@@ -1,0 +1,201 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    height: 100vh; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: black;
+    padding: 10px 5px 2px;
+
+    /* background: linear-gradient(135deg, red,white); */
+}
+
+.myaadhar{
+    width: 60vh ;
+    height: auto;
+    padding: 10px 5px 5px 10px;
+    color:ghostwhite;
+    text-align: center;
+     background-color: white;
+     
+  
+}
+.aadhar-content {
+    width: 100vh;
+    height: 120px;
+    display:flex;
+    padding-top: 20px;
+    text-align: center;
+    
+    
+  
+}
+
+h1 {
+  text-align: center;
+    color: black;
+    margin-bottom: 25px;
+    font-size: 10px;
+} 
+p{
+  /* text-align: center; */
+  color: black;
+    font-size:20px;
+    margin-bottom:2px;
+    
+   
+    
+    
+  }
+img {
+    width: 65px;
+    height: 85px;
+    display: block;
+    object-fit: cover;
+    padding-top: 10px;
+    
+    
+    background-color: white;
+    margin-right:25px;
+}
+.qr{
+width:75px;
+    height:75px;
+    display: block;
+    object-fit: cover;
+    justify-content: right;
+    text-align: left;
+  
+    
+    
+    background-color: white;
+    margin-left:38px;
+    margin-top: 10px;
+}
+.number{
+  color: black;
+    font-size:45px;
+    font-weight:bold;
+}
+h2{
+  color: black;
+    font-size:20px;
+    
+}
+.footer{
+  color: black;
+    font-size:12px;
+    margin-top:10px;
+    justify-content: center;
+    border-top:2px solid rgb(183, 23, 23)
+}
+.logo{
+  margin-top: 10px;
+  height: 10px;
+    display: block;
+    object-fit: cover;
+  
+    display: flex;
+    
+    align-items: center;
+    
+    background-color: white;
+    
+}
+.logo img{
+  height:50px;
+  width:40px;
+  display: block;
+    object-fit: cover;
+  /* margin-bottom: 15px; */
+    display: flex;
+    
+    
+    background-color: white;
+  
+}
+.title{
+  margin-top: 25px;
+  align-items: center;
+  font-size: 25px;
+}
+.symbol{
+   height:70px;
+  width:70px;
+  display: block;
+    object-fit: cover;
+  margin-left: 5 0px;
+  margin-top: 20px;
+    display: flex;
+    
+    
+    background-color: white;
+}
+.details{
+   color: black;
+    font-size:35px;
+    margin-top:15px;
+}
+
+.flag-area {
+  
+    width: 200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.orange-flag {
+  margin-right: 10px;
+    width: 160px;
+    height: 10px;
+
+    background-color: orange;
+
+    
+}
+
+.flag-text {
+  margin-right: 10px;
+    width: 160px;
+    height: 10px;
+
+    background-color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: black;
+    font-size: 10px;
+    font-weight: bold;
+}
+
+
+.green-flag {margin-right: 10px;
+    width: 160px;
+    height: 20px;
+
+    background-color: green;
+   /* filter: blur(1px) */
+    
+}
+.orange-flag,
+.green-flag {
+    width: 170px;
+    height: 8px;
+
+    mask-image: linear-gradient(
+        to right,
+        transparent 0%,
+        black 12%,
+        black 88%,
+        transparent 100%
+    );
+
+}
